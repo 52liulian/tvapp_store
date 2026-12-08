@@ -11,7 +11,7 @@
 ![首页](https://raw.githubusercontent.com/youhunwl/TVAPP/main/影视/猫窝Meow/screenshots/01-home.jpg)
 ![搜索](https://raw.githubusercontent.com/youhunwl/TVAPP/main/影视/猫窝Meow/screenshots/02-search.jpg)
 ![详情](https://raw.githubusercontent.com/youhunwl/TVAPP/main/影视/猫窝Meow/screenshots/03-detail.jpg)
-![播放](https://raw.githubusercontent.com/youhunwl/TVAPP/main/影视/猫窝Meow/screenshots/10-play.jpg)
+![播放](https://raw.githubusercontent.com/youhunwl/TVAPP/main/影视/猫窝Meow/screenshots/04-play.jpg)
 
 下载：https://github.com/upchr/meow/releases/latest
 当前版本 APK：https://github.com/upchr/meow/releases/download/release-v1.5.6/MeowTV_02_tv_1.5.6.apk
